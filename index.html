@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#203b30"><title>Лесная бухта — отдых ближе к природе</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><script type="module" src="js/app.js"></script>
+</head><body>
+<header class="header"><a class="brand" href="#top"><span class="brand-symbol">⌁</span><span>лесная <b>бухта</b></span></a>
+<nav aria-label="Основная навигация"><a href="#choose">Домики</a><a href="#bookings">Мои брони <span id="nav-count" class="count">0</span></a></nav><a class="header-link" href="#choose">Найти дом ↗</a></header>
+<main id="top">
+<section class="hero"><div class="hero-copy"><p class="eyebrow"><i></i> МЕСТО, ГДЕ МОЖНО ВЫДОХНУТЬ</p><h1>Поближе<br>к <em>тишине.</em></h1>
+<p class="hero-text">Небольшие домики среди сосен, тёплый свет в окнах и озеро в двух шагах. Выбери своё место для перезагрузки.</p>
+<a class="button" href="#choose">Выбрать домик ↓</a><div class="hero-facts"><span>⌁ Карелия, берег Ладоги</span><span>✳ 8 уютных домиков</span></div></div>
+<div class="hero-art" role="img" aria-label="Домик среди сосен у озера"><div class="art-sun"></div><div class="art-hill hill-one"></div><div class="art-hill hill-two"></div>
+<div class="art-pine pine-one"></div><div class="art-pine pine-two"></div><div class="art-pine pine-three"></div>
+<div class="art-cabin"><div class="roof"></div><div class="cabin-wall"><i></i><b></b></div><div class="cabin-base"></div></div><div class="art-lake"></div>
+<div class="art-caption"><span>01 / ЛЕСНАЯ БУХТА</span><span>ТИШИНА НАЧИНАЕТСЯ ЗДЕСЬ</span></div></div></section>
+<section class="section" id="choose"><div class="section-title"><div><p class="eyebrow">ТВОЁ МЕСТО УЖЕ ЖДЁТ</p><h2>Выбери домик</h2></div>
+<p>Найди подходящий вариант на карте или в списке. Все домики разные — но в каждом есть всё для спокойного отдыха.</p></div>
+<div class="filters"><div class="filter-field"><label for="capacity-filter">Количество гостей</label><select id="capacity-filter"><option value="1">От 1 гостя</option><option value="2">От 2 гостей</option><option value="3">От 3 гостей</option><option value="4">От 4 гостей</option><option value="5">От 5 гостей</option><option value="6">От 6 гостей</option></select></div>
+<div class="filter-field price-filter"><label for="price-filter">Цена за ночь <output id="price-output">15 000 ₽</output></label><input id="price-filter" type="range" min="5000" max="15000" step="500" value="15000"><div class="range-labels"><span>5 000 ₽</span><span>15 000 ₽</span></div></div>
+<button class="reset-button" id="reset-filters" type="button">Сбросить фильтры ↺</button></div>
+<div class="legend"><span><i class="dot dot-free"></i> Свободен</span><span><i class="dot dot-selected"></i> Выбран</span><span><i class="dot dot-busy"></i> Занят</span></div>
+<div class="booking-layout"><div class="map-side"><div class="map-heading"><span>СХЕМА ПОСЁЛКА</span><span>МАСШТАБ УСЛОВНЫЙ · 2026</span></div>
+<div class="village-map" id="village-map" aria-label="Схема посёлка с домиками"><div class="water"><span>ТИХОЕ ОЗЕРО</span></div><div class="island"></div>
+<div class="road road-a"></div><div class="road road-b"></div><div class="trail trail-a"></div><div class="trail trail-b"></div>
+<span class="tree tree-a">♠</span><span class="tree tree-b">♠</span><span class="tree tree-c">♠</span><span class="tree tree-d">♠</span><span class="tree tree-e">♠</span><span class="tree tree-f">♠</span>
+<span class="map-label forest-label">СОСНОВЫЙ ЛЕС</span><span class="map-label pier-label">ПИРС</span><div id="map-houses" class="map-houses"></div><div class="compass"><small>N</small>↑</div><div class="map-scale">⌁ <small>к озеру</small></div></div>
+<p class="map-hint">Нажми на домик на схеме или выбери его в списке ниже.</p><div class="list-heading"><h3>Все домики</h3><span id="results-count">8 вариантов</span></div>
+<div class="house-list" id="house-list" aria-live="polite"></div><p class="empty-state" id="empty-state" hidden>По этим параметрам ничего не нашлось. Попробуй изменить фильтры.</p></div>
+<aside class="detail-side" aria-label="Карточка выбранного домика"><div class="detail-card" id="detail-card"><div class="placeholder"><span class="placeholder-icon">⌂</span><p class="eyebrow">ТВОЙ БУДУЩИЙ УИКЕНД</p><h3>Выбери домик<br>на карте</h3><p>Здесь появится описание, условия и форма бронирования.</p></div></div>
+<div class="tip-card"><span>✳</span><div><b>Нужна пауза?</b><p>Все домики находятся в тихой части посёлка, рядом с природными тропами и водой.</p></div></div></aside></div></section>
+<section class="bookings-section" id="bookings"><div class="section bookings-wrap"><div class="section-title"><div><p class="eyebrow">ТВОИ ПЛАНЫ</p><h2>Мои брони <span id="booking-count" class="heading-count">0</span></h2></div><p>Здесь хранятся подтверждённые учебные бронирования. Передумал(а)? Бронь можно отменить в любой момент.</p></div>
+<div id="bookings-list" class="bookings-list"></div><div id="bookings-empty" class="bookings-empty"><span>✳</span><h3>Пока здесь тихо</h3><p>Выбери домик и оформи первую бронь — она появится в этом разделе.</p><a href="#choose">Посмотреть домики ↗</a></div></div></section></main>
+<footer class="footer"><div class="footer-top"><a class="brand brand-light" href="#top"><span class="brand-symbol">⌁</span><span>лесная <b>бухта</b></span></a><p>Пусть за окном будут только сосны.</p><a href="#top">Наверх ↑</a></div><div class="footer-bottom"><span>© 2026 ЛЕСНАЯ БУХТА</span><span>УЧЕБНЫЙ ПРОЕКТ · НЕ ЯВЛЯЕТСЯ РЕАЛЬНЫМ СЕРВИСОМ</span></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div><div id="storage-warning" class="storage-warning" role="status" hidden></div>
+<div class="demo-note">Учебное демо: бронирования сохраняются только в этом браузере. Реальная бронь не оформляется.</div></body></html>
